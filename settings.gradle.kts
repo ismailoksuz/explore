@@ -14,3 +14,4 @@ dependencyResolutionManagement {
 }
 rootProject.name = "ExplorerISO"
 include(":app")
+if (file("explorer").exists()) include(":explorer")
